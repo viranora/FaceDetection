@@ -32,4 +32,4 @@ This project is optimized to run on Google Colab. If you wish to run it on a loc
     * Download the required `.xml` model and test image.
     * Process the image and view the result.
 
-### by vira
+### by sema
